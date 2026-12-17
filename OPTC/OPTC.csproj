@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{36CD1A72-28B8-47D6-B3CA-EFDDEF8239C4}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>OPTC</RootNamespace>
+    <AssemblyName>OPTC</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="FormCHLightControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="FormCHLightControl.Designer.cs">
+      <DependentUpon>FormCHLightControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormLightConfig.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="FormLightConfig.Designer.cs">
+      <DependentUpon>FormLightConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMulitLightConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMulitLightConfig.Designer.cs">
+      <DependentUpon>FormMulitLightConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormSingleLightConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSingleLightConfig.Designer.cs">
+      <DependentUpon>FormSingleLightConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LightC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="LightC.Designer.cs">
+      <DependentUpon>LightC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LightConfig.cs" />
+    <Compile Include="LightControlerManager.cs" />
+    <Compile Include="LightControlModel.cs" />
+    <Compile Include="LightFormManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LightFormManager.Designer.cs">
+      <DependentUpon>LightFormManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModuleTrig.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ModuleTrig.Designer.cs">
+      <DependentUpon>ModuleTrig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OPTCForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OPTCForm.Designer.cs">
+      <DependentUpon>OPTCForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OPTController.cs" />
+    <Compile Include="OPTControllerAPI.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SeqTableData.cs" />
+    <EmbeddedResource Include="FormCHLightControl.resx">
+      <DependentUpon>FormCHLightControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLightConfig.resx">
+      <DependentUpon>FormLightConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMulitLightConfig.resx">
+      <DependentUpon>FormMulitLightConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSingleLightConfig.resx">
+      <DependentUpon>FormSingleLightConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LightC.resx">
+      <DependentUpon>LightC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LightFormManager.resx">
+      <DependentUpon>LightFormManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModuleTrig.resx">
+      <DependentUpon>ModuleTrig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OPTCForm.resx">
+      <DependentUpon>OPTCForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Service Include="{94E38DFF-614B-4cbd-B67C-F211BB35CE8B}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

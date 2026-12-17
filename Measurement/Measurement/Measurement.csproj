@@ -1,0 +1,219 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{612EDD61-BB57-4063-A057-544AB981EEFB}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Measurement</RootNamespace>
+    <AssemblyName>Measurement</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;HuangGuangStation</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <UseVSHostingProcess>true</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AOIFrameWork, Version=2.0.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\DLL\AOIFrameWork.dll</HintPath>
+    </Reference>
+    <Reference Include="RegisterAOI, Version=2.0.0.0, Culture=neutral, PublicKeyToken=bf3e5813db69b48b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\DLL\RegisterAOI.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="VisionLibNet, Version=18.11.0.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\DLL\VisionLibNet.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Common\XMLSerializer.cs" />
+    <Compile Include="FormInspectParamSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormInspectParamSet.Designer.cs">
+      <DependentUpon>FormInspectParamSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormRegionInspectParamSet.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="FormRegionInspectParamSet.Designer.cs">
+      <DependentUpon>FormRegionInspectParamSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InsPectRegion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InsPectRegion.Designer.cs">
+      <DependentUpon>InsPectRegion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Inspect\DataLayer\CommonDatas.cs" />
+    <Compile Include="Inspect\DataLayer\CowInspectItem.cs" />
+    <Compile Include="Inspect\DataLayer\IMeasureResultRecord.cs" />
+    <Compile Include="Inspect\Helper\HalconWindowHelper.cs" />
+    <Compile Include="Inspect\InspectMeths\CowInspectMethInterFace.cs" />
+    <Compile Include="Inspect\DataLayer\CowInspectPlat.cs" />
+    <Compile Include="Inspect\InspectMeths\Meth_CircularToCircularDist.cs" />
+    <Compile Include="Inspect\InspectMeths\Meth_FitLineWidth.cs" />
+    <Compile Include="Inspect\InspectMeths\Meth_PositionOffset.cs" />
+    <Compile Include="Inspect\MethUI\FormFitLineWidthParam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Inspect\MethUI\FormFitLineWidthParam.Designer.cs">
+      <DependentUpon>FormFitLineWidthParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Inspect\MethUI\FormPositionOffsetSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Inspect\MethUI\FormPositionOffsetSet.Designer.cs">
+      <DependentUpon>FormPositionOffsetSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModifyRegionMofel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModifyRegionMofel.Designer.cs">
+      <DependentUpon>ModifyRegionMofel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Inspect\InspectMeths\Meth_CircleDistances.cs" />
+    <Compile Include="Inspect\InspectMeths\Meth_CircularMeasure.cs" />
+    <Compile Include="Inspect\InspectMeths\Meth_CirLineDist.cs" />
+    <Compile Include="Inspect\InspectMeths\Meth_Cir_One_Dimensional.cs" />
+    <Compile Include="Inspect\InspectMeths\Meth_Line_One_Dimensional.cs" />
+    <Compile Include="Inspect\InspectMeths\Meth_RectangleMeasure.cs" />
+    <Compile Include="Inspect\DataLayer\InspectResult.cs" />
+    <Compile Include="Inspect\InspectMeths\Meth_LineToLineDis.cs" />
+    <Compile Include="Inspect\MethUI\FormFitCircleMethParam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Inspect\MethUI\FormFitCircleMethParam.Designer.cs">
+      <DependentUpon>FormFitCircleMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Inspect\MethUI\FormFitLCMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Inspect\MethUI\FormFitLCMethParam.Designer.cs">
+      <DependentUpon>FormFitLCMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasureMent_Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasureMent_Main.Designer.cs">
+      <DependentUpon>MeasureMent_Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Inspect\DataLayer\MeasureRegion.cs" />
+    <Compile Include="SettingParameter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SettingParameter.Designer.cs">
+      <DependentUpon>SettingParameter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="FormInspectParamSet.resx">
+      <DependentUpon>FormInspectParamSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRegionInspectParamSet.resx">
+      <DependentUpon>FormRegionInspectParamSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Inspect\MethUI\FormFitLineWidthParam.resx">
+      <DependentUpon>FormFitLineWidthParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Inspect\MethUI\FormPositionOffsetSet.resx">
+      <DependentUpon>FormPositionOffsetSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModifyRegionMofel.resx">
+      <DependentUpon>ModifyRegionMofel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InsPectRegion.resx">
+      <DependentUpon>InsPectRegion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Inspect\MethUI\FormFitCircleMethParam.resx">
+      <DependentUpon>FormFitCircleMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Inspect\MethUI\FormFitLCMethParam.resx">
+      <DependentUpon>FormFitLCMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasureMent_Main.resx">
+      <DependentUpon>MeasureMent_Main.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SettingParameter.resx">
+      <DependentUpon>SettingParameter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\InspectionSystem\InspectionSystem.csproj">
+      <Project>{29747b79-68c5-4877-a0f0-f0efb314afc8}</Project>
+      <Name>InspectionSystem</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\PublicFuctionMeth\PublicFuctionMeth.csproj">
+      <Project>{f43b3429-3802-4f2d-9e5a-999c0be41ca4}</Project>
+      <Name>PublicFuctionMeth</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FD566843-F17F-4224-A47F-D33C10605156}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>MeasureSystem</RootNamespace>
+    <AssemblyName>MeasureSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AOIFrameWork">
+      <HintPath>..\DLL\AOIFrameWork.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="VisionLibNet">
+      <HintPath>..\DLL\VisionLibNet.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CryResultInfo\CryResultInfo.cs" />
+    <Compile Include="Enums\ImageType.cs" />
+    <Compile Include="Enums\InitStatus.cs" />
+    <Compile Include="Enums\JudgeResultType.cs" />
+    <Compile Include="Enums\MeasureMethEnum.cs" />
+    <Compile Include="Enums\MeasureMethType.cs" />
+    <Compile Include="Enums\PlatRunStatus.cs" />
+    <Compile Include="Enums\ProcessRegionMes.cs" />
+    <Compile Include="Enums\RunMode.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Meths\IMeasureMeth.cs" />
+    <Compile Include="Meths\IUnionMeasureAnalyzeJudge.cs" />
+    <Compile Include="Meths\Meth_CircleDistances.cs" />
+    <Compile Include="Meths\Meth_CircularMeasure.cs" />
+    <Compile Include="Meths\Meth_CircularToCircularDist.cs" />
+    <Compile Include="Meths\Meth_FitLineWidth.cs" />
+    <Compile Include="Meths\Meth_LineToLineDis.cs" />
+    <Compile Include="Meths\Meth_PositionOffset.cs" />
+    <Compile Include="MethViews\FormCircleToCircle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MethViews\FormCircleToCircle.Designer.cs">
+      <DependentUpon>FormCircleToCircle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MethViews\FormLineToLineDist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MethViews\FormLineToLineDist.Designer.cs">
+      <DependentUpon>FormLineToLineDist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MethViews\FormCircularMeasure.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MethViews\FormCircularMeasure.Designer.cs">
+      <DependentUpon>FormCircularMeasure.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MethViews\FormFitCircleMethParam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MethViews\FormFitCircleMethParam.Designer.cs">
+      <DependentUpon>FormFitCircleMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MethViews\FormFitLineWidthParam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MethViews\FormFitLineWidthParam.Designer.cs">
+      <DependentUpon>FormFitLineWidthParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MethViews\FormPositionOffsetSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MethViews\FormPositionOffsetSet.Designer.cs">
+      <DependentUpon>FormPositionOffsetSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MethViews\IMethForm.cs" />
+    <Compile Include="Models\DefectMes.cs" />
+    <Compile Include="Models\CommonDatas.cs" />
+    <Compile Include="Models\CryResultMes.cs" />
+    <Compile Include="Models\MeasureModelItem.cs" />
+    <Compile Include="Models\MeasureAnalyzeItem.cs" />
+    <Compile Include="Models\MeasureItem.cs" />
+    <Compile Include="Models\MeasureOutputMes.cs" />
+    <Compile Include="Models\MeasurePlat.cs" />
+    <Compile Include="Models\MeasureResult.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Views\FormCryMeasureResultShow.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\FormCryMeasureResultShow.Designer.cs">
+      <DependentUpon>FormCryMeasureResultShow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\FormManualTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\FormManualTest.Designer.cs">
+      <DependentUpon>FormManualTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\FormMeasureModelMatchManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\FormMeasureModelMatchManager.Designer.cs">
+      <DependentUpon>FormMeasureModelMatchManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\FormMethAnalyze.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\FormMethAnalyze.Designer.cs">
+      <DependentUpon>FormMethAnalyze.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\FormMeasureMethAnalyzeParamSet.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\FormMeasureMethAnalyzeParamSet.Designer.cs">
+      <DependentUpon>FormMeasureMethAnalyzeParamSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\FormMethConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\FormMethConfig.Designer.cs">
+      <DependentUpon>FormMethConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ModifyRegionMofel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\ModifyRegionMofel.Designer.cs">
+      <DependentUpon>ModifyRegionMofel.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MethViews\FormCircleToCircle.resx">
+      <DependentUpon>FormCircleToCircle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MethViews\FormLineToLineDist.resx">
+      <DependentUpon>FormLineToLineDist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MethViews\FormCircularMeasure.resx">
+      <DependentUpon>FormCircularMeasure.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MethViews\FormFitCircleMethParam.resx">
+      <DependentUpon>FormFitCircleMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MethViews\FormFitLineWidthParam.resx">
+      <DependentUpon>FormFitLineWidthParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MethViews\FormPositionOffsetSet.resx">
+      <DependentUpon>FormPositionOffsetSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Views\FormCryMeasureResultShow.resx">
+      <DependentUpon>FormCryMeasureResultShow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\FormManualTest.resx">
+      <DependentUpon>FormManualTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\FormMeasureModelMatchManager.resx">
+      <DependentUpon>FormMeasureModelMatchManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\FormMethAnalyze.resx">
+      <DependentUpon>FormMethAnalyze.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\FormMeasureMethAnalyzeParamSet.resx">
+      <DependentUpon>FormMeasureMethAnalyzeParamSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\FormMethConfig.resx">
+      <DependentUpon>FormMethConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\ModifyRegionMofel.resx">
+      <DependentUpon>ModifyRegionMofel.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ImageConvertCenter\ImageConvertCenter.csproj">
+      <Project>{9a409e22-4324-4c50-b35e-a02634cc6d65}</Project>
+      <Name>ImageConvertCenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\InspectionSystem\InspectionSystem.csproj">
+      <Project>{29747b79-68c5-4877-a0f0-f0efb314afc8}</Project>
+      <Name>InspectionSystem</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\PublicFuctionMeth\PublicFuctionMeth.csproj">
+      <Project>{f43b3429-3802-4f2d-9e5a-999c0be41ca4}</Project>
+      <Name>PublicFuctionMeth</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

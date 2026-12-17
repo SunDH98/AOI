@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{323E0E79-73AA-412C-9E8E-A977E5411FD4}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>LightWeakDetection</RootNamespace>
+    <AssemblyName>LightWeakDetection</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AOIFrameWork">
+      <HintPath>..\DLL\AOIFrameWork.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="VisionLibNet">
+      <HintPath>..\DLL\VisionLibNet.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CImageGrayMonitor.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormImageGrayMonitor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormImageGrayMonitor.Designer.cs">
+      <DependentUpon>FormImageGrayMonitor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="FormImageGrayMonitor.resx">
+      <DependentUpon>FormImageGrayMonitor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CameraManage\CameraFactory.csproj">
+      <Project>{a874563c-2e0e-4458-9927-da1051588ebd}</Project>
+      <Name>CameraFactory</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CameraWorkOperator\CameraWorkOperator.csproj">
+      <Project>{847c5f7d-bb7e-43da-b16a-a5236855c368}</Project>
+      <Name>CameraWorkOperator</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ImageConvertCenter\ImageConvertCenter.csproj">
+      <Project>{9a409e22-4324-4c50-b35e-a02634cc6d65}</Project>
+      <Name>ImageConvertCenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MotionCard\MotionCard.csproj">
+      <Project>{82cbde96-b902-475f-afc1-a72763785375}</Project>
+      <Name>MotionCard</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OPTC\OPTC.csproj">
+      <Project>{36cd1a72-28b8-47d6-b3ca-efddef8239c4}</Project>
+      <Name>OPTC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\PublicFuctionMeth\PublicFuctionMeth.csproj">
+      <Project>{f43b3429-3802-4f2d-9e5a-999c0be41ca4}</Project>
+      <Name>PublicFuctionMeth</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

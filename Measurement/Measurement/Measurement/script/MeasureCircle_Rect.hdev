@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="18.11.0.1">
+<procedure name="main">
+<interface/>
+<body>
+<l>read_image (Image1, 'D:/HanslaserWorkspace/01/Hanslaser/05-COW/Image/Image/量测测试/1.bmp')</l>
+<l>gen_circle (ROI_0, 987.57, 1317.37, 101.485)</l>
+<l>smallest_circle(ROI_0, Row, Column, Radius)</l>
+<c></c>
+<l>gen_rectangle1 (ROI_0, 771.381, 949.07, 1918.37, 1517.18)</l>
+<l>smallest_rectangle2(ROI_0, Row2, Column2, Phi, Length1, Length2)</l>
+<c></c>
+<l>MeasureLen1 := 50</l>
+<l>MeasureLen2:= 3</l>
+<l>MeasureSigma := 1</l>
+<l>MeasureThreshold:= 20</l>
+<l>MeasureTransition:= 'all'</l>
+<l>MeasureMinScore:= 0.5</l>
+<l>MeasureSelect:= 'last'</l>
+<c></c>
+<l>create_metrology_model(MetrologyHandle)</l>
+<l>* add_metrology_object_generic(MetrologyHandle, 'circle', [Row, Column, Radius],MeasureLen1, MeasureLen2, MeasureSigma, MeasureThreshold, \
+                             ['measure_transition','instances_outside_measure_regions'], ['negative','false'], Index1)</l>
+<c></c>
+<l>add_metrology_object_generic(MetrologyHandle, 'rectangle2', [Row2, Column2, Phi, Length1, Length2],\
+                             MeasureLen1, MeasureLen2, MeasureSigma, MeasureThreshold, [], [], Index1)</l>
+<l>set_metrology_object_param(MetrologyHandle, Index1, 'measure_transition', MeasureTransition)</l>
+<l>set_metrology_object_param(MetrologyHandle, Index1, 'min_score', MeasureMinScore)</l>
+<l>set_metrology_object_param(MetrologyHandle, Index1, 'measure_select', MeasureSelect)</l>
+<l>apply_metrology_model(Image1, MetrologyHandle)</l>
+<l>* set_metrology_object_param(MetrologyHandle, 'all', 'num_instances', 1)</l>
+<c></c>
+<l>get_metrology_object_result(MetrologyHandle, 0, 'all', 'result_type', 'all_param', Parameter)</l>
+<l>get_metrology_object_result_contour(Contour, MetrologyHandle, 'all', 'all', 1.5)</l>
+<l>get_metrology_object_measures(Contours, MetrologyHandle, 'all', 'all', Row1, Column1)</l>
+<l>gen_cross_contour_xld(Cross, Row1, Column1, 6, Phi)</l>
+<l>clear_metrology_object(MetrologyHandle, 'all')</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

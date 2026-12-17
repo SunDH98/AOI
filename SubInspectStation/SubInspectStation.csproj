@@ -1,0 +1,219 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{051E2917-DE8A-492E-ADED-19D794C3B7A8}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SubInspectStation</RootNamespace>
+    <AssemblyName>SubInspectStation</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AOIFrameWork">
+      <HintPath>..\DLL\AOIFrameWork.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="VisionLibNet">
+      <HintPath>..\DLL\VisionLibNet.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Enums\StationType.cs" />
+    <Compile Include="Enums\WaferInch.cs" />
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\DevicesCol.cs" />
+    <Compile Include="Models\PlatRotate.cs" />
+    <Compile Include="Models\RunProcessData.cs" />
+    <Compile Include="Models\ScreenShot.cs" />
+    <Compile Include="Enums\CombineMode.cs" />
+    <Compile Include="Param\CryFuctionParam.cs" />
+    <Compile Include="Param\DirectMeasureWorkParam.cs" />
+    <Compile Include="Param\MeasureWorkerParam.cs" />
+    <Compile Include="Param\ReviewWorkerParam.cs" />
+    <Compile Include="Param\StationParam.cs" />
+    <Compile Include="Param\SystemParam.cs" />
+    <Compile Include="Param\WorkParam.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Result\CryMeasureResult.cs" />
+    <Compile Include="Result\IGenMeasureResultImage.cs" />
+    <Compile Include="Result\MeasureMethResultData.cs" />
+    <Compile Include="Result\WorkResult.cs" />
+    <Compile Include="Service\IReviewService.cs" />
+    <Compile Include="Station\DirectMeasureStation.cs" />
+    <Compile Include="Result\Result.cs" />
+    <Compile Include="Station\MeasureStation.cs" />
+    <Compile Include="Station\ReviewStation.cs" />
+    <Compile Include="SubStationHelper.cs" />
+    <Compile Include="Station\Station.cs" />
+    <Compile Include="View\IViewCallSaveWorkParam.cs" />
+    <Compile Include="View\DirectMeasureStationView .cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="View\DirectMeasureStationView .Designer.cs">
+      <DependentUpon>DirectMeasureStationView .cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\MeasureStationView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="View\MeasureStationView.Designer.cs">
+      <DependentUpon>MeasureStationView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\ReviewStationView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="View\ReviewStationView.Designer.cs">
+      <DependentUpon>ReviewStationView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\WaferView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="View\WaferView.Designer.cs">
+      <DependentUpon>WaferView.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="View\DirectMeasureStationView .resx">
+      <DependentUpon>DirectMeasureStationView .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\MeasureStationView.resx">
+      <DependentUpon>MeasureStationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\ReviewStationView.resx">
+      <DependentUpon>ReviewStationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\WaferView.resx">
+      <DependentUpon>WaferView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AutoFocusSystem\AutoFocusSystem.csproj">
+      <Project>{4049b196-1010-4e94-987a-674eacde1a5e}</Project>
+      <Name>AutoFocusSystem</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CameraManage\CameraFactory.csproj">
+      <Project>{a874563c-2e0e-4458-9927-da1051588ebd}</Project>
+      <Name>CameraFactory</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CameraWorkOperator\CameraWorkOperator.csproj">
+      <Project>{847c5f7d-bb7e-43da-b16a-a5236855c368}</Project>
+      <Name>CameraWorkOperator</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DataStructure\DataStructure.csproj">
+      <Project>{efe955d8-ac65-4086-bf5e-41606bb0fdd8}</Project>
+      <Name>DataStructure</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DualCameraCalibration\DualCameraCalibration.csproj">
+      <Project>{e10d50e8-79bd-46af-b1fd-bba8b8a6fb91}</Project>
+      <Name>DualCameraCalibration</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ImageConvertCenter\ImageConvertCenter.csproj">
+      <Project>{9a409e22-4324-4c50-b35e-a02634cc6d65}</Project>
+      <Name>ImageConvertCenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\InspectDataSummary\InspectDataSummary.csproj">
+      <Project>{d54d62f2-00f9-4535-a4e8-f096d9e5c2d7}</Project>
+      <Name>InspectDataSummary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\InspectionSystem\InspectionSystem.csproj">
+      <Project>{29747b79-68c5-4877-a0f0-f0efb314afc8}</Project>
+      <Name>InspectionSystem</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LenAdapterSystem\LenAdapterSystem.csproj">
+      <Project>{53a062f8-4ec8-4644-9974-fb1e1792a387}</Project>
+      <Name>LenAdapterSystem</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MeasureSystem\MeasureSystem.csproj">
+      <Project>{fd566843-f17f-4224-a47f-d33c10605156}</Project>
+      <Name>MeasureSystem</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MotionCard\MotionCard.csproj">
+      <Project>{82cbde96-b902-475f-afc1-a72763785375}</Project>
+      <Name>MotionCard</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OPTC\OPTC.csproj">
+      <Project>{36cd1a72-28b8-47d6-b3ca-efddef8239c4}</Project>
+      <Name>OPTC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\PublicFuctionMeth\PublicFuctionMeth.csproj">
+      <Project>{f43b3429-3802-4f2d-9e5a-999c0be41ca4}</Project>
+      <Name>PublicFuctionMeth</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\RecipeLibrary\RecipeLibrary.csproj">
+      <Project>{62eecf27-0f73-4385-8cbf-c76bcc7182a4}</Project>
+      <Name>RecipeLibrary</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

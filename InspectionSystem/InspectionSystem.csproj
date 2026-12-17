@@ -1,0 +1,694 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{29747B79-68C5-4877-A0F0-F0EFB314AFC8}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>InspectionSystem</RootNamespace>
+    <AssemblyName>InspectionSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;!WTest !SkipResult !debug</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>
+    </StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AOIFrameWork, Version=2.0.6.17, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\DLL\AOIFrameWork.dll</HintPath>
+    </Reference>
+    <Reference Include="ImageListView">
+      <HintPath>..\..\MiscoLED-ver2.1.3.97\DLL\ImageListView.dll</HintPath>
+    </Reference>
+    <Reference Include="RegisterAOI, Version=1.0.9.9, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\DLL\RegisterAOI.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="VisionLibNet, Version=18.11.0.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\DLL\VisionLibNet.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="InspectParamForm\FormMatchWorkerManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InspectParamForm\FormMatchWorkerManager.Designer.cs">
+      <DependentUpon>FormMatchWorkerManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InspectParamForm\FormMethAnalyzeParamSet.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="InspectParamForm\FormMethAnalyzeParamSet.Designer.cs">
+      <DependentUpon>FormMethAnalyzeParamSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormSetMatchSearchRegion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSetMatchSearchRegion.Designer.cs">
+      <DependentUpon>FormSetMatchSearchRegion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormSimpleMatchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSimpleMatchForm.Designer.cs">
+      <DependentUpon>FormSimpleMatchForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AppConfig.cs" />
+    <Compile Include="CreateModel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CreateModel.Designer.cs">
+      <DependentUpon>CreateModel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCreateNCCModel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="FormCreateNCCModel.Designer.cs">
+      <DependentUpon>FormCreateNCCModel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCryDefectShow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCryDefectShow.Designer.cs">
+      <DependentUpon>FormCryDefectShow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DefectFlow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DefectFlow.Designer.cs">
+      <DependentUpon>DefectFlow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCartRegionManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCartRegionManager.Designer.cs">
+      <DependentUpon>FormCartRegionManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCryResultShow.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="FormCryResultShow.Designer.cs">
+      <DependentUpon>FormCryResultShow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormGoldenDie.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormGoldenDie.Designer.cs">
+      <DependentUpon>FormGoldenDie.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormGoldenResultShow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormGoldenResultShow.Designer.cs">
+      <DependentUpon>FormGoldenResultShow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormImgReduced.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormImgReduced.Designer.cs">
+      <DependentUpon>FormImgReduced.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormInspectDieTypeConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormInspectDieTypeConfig.Designer.cs">
+      <DependentUpon>FormInspectDieTypeConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormInspectPlatConfig1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormInspectPlatConfig1.Designer.cs">
+      <DependentUpon>FormInspectPlatConfig1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormRegionManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormRegionManager.Designer.cs">
+      <DependentUpon>FormRegionManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InspectParamForm\FormInspectDieParamSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InspectParamForm\FormInspectDieParamSet.Designer.cs">
+      <DependentUpon>FormInspectDieParamSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InspectParamForm\FormInspectDieTypeParamSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InspectParamForm\FormInspectDieTypeParamSet.Designer.cs">
+      <DependentUpon>FormInspectDieTypeParamSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormInspectMethBinSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormInspectMethBinSet.Designer.cs">
+      <DependentUpon>FormInspectMethBinSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormInspectMethManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormInspectMethManager.Designer.cs">
+      <DependentUpon>FormInspectMethManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormInspectPlats.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormInspectPlats.Designer.cs">
+      <DependentUpon>FormInspectPlats.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMethDefectShow.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="FormMethDefectShow.Designer.cs">
+      <DependentUpon>FormMethDefectShow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormModelMatchManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormModelMatchManager.Designer.cs">
+      <DependentUpon>FormModelMatchManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormShowTime.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormShowTime.Designer.cs">
+      <DependentUpon>FormShowTime.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InspectParamForm\FormAnalyzeMes.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="InspectParamForm\FormAnalyzeMes.Designer.cs">
+      <DependentUpon>FormAnalyzeMes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InspectParamForm\FormItemsJudgeParamSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InspectParamForm\FormItemsJudgeParamSet.Designer.cs">
+      <DependentUpon>FormItemsJudgeParamSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InspectParamForm\FormInspectParamSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InspectParamForm\FormInspectParamSet.Designer.cs">
+      <DependentUpon>FormInspectParamSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InspectParamForm\FormItemsInspectParamSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InspectParamForm\FormItemsInspectParamSet.Designer.cs">
+      <DependentUpon>FormItemsInspectParamSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InspectParamForm\FormJudgeParamSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InspectParamForm\FormJudgeParamSet.Designer.cs">
+      <DependentUpon>FormJudgeParamSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InspectParamForm\FormMatchInspectParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="InspectParamForm\FormMatchInspectParam.Designer.cs">
+      <DependentUpon>FormMatchInspectParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InspectParamForm\FormMatchMakeUpParam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InspectParamForm\FormMatchMakeUpParam.Designer.cs">
+      <DependentUpon>FormMatchMakeUpParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InspectParamForm\FormMatchParam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InspectParamForm\FormMatchParam.Designer.cs">
+      <DependentUpon>FormMatchParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InspectParamForm\FormRegionInspectParamSet.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="InspectParamForm\FormRegionInspectParamSet.Designer.cs">
+      <DependentUpon>FormRegionInspectParamSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InspectParamForm\FormRegionJudgeParamSet.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="InspectParamForm\FormRegionJudgeParamSet.Designer.cs">
+      <DependentUpon>FormRegionJudgeParamSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helper\HalconWindowHelper.cs" />
+    <Compile Include="ModelMatch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModelMatch.Designer.cs">
+      <DependentUpon>ModelMatch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\CommonDatas.cs" />
+    <Compile Include="FormGetCryImg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormGetCryImg.Designer.cs">
+      <DependentUpon>FormGetCryImg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\IDefectRecord.cs" />
+    <Compile Include="NewMeths\InspectMeths\IDeepDefectMeth.cs" />
+    <Compile Include="NewMeths\InspectMeths\IGetCompareResult.cs" />
+    <Compile Include="NewMeths\InspectMeths\IGetRegionClip.cs" />
+    <Compile Include="NewMeths\InspectMeths\IUnionAnalyzeJudge.cs" />
+    <Compile Include="NewMeths\InspectMeths\Meth_AreaClosure.cs" />
+    <Compile Include="NewMeths\InspectMeths\Meth_DefectBreak.cs" />
+    <Compile Include="NewMeths\InspectMeths\Meth_MarginCheck.cs" />
+    <Compile Include="NewMeths\InspectMeths\Meth_ChipOffset.cs" />
+    <Compile Include="NewMeths\InspectMeths\Meth_CryCrack.cs" />
+    <Compile Include="NewMeths\InspectMeths\Meth_DeepDefectCheck.cs" />
+    <Compile Include="NewMeths\InspectMeths\Meth_FitLC.cs" />
+    <Compile Include="NewMeths\InspectMeths\Meth_Measure.cs" />
+    <Compile Include="NewMeths\MatchMeths\MatchItem.cs" />
+    <Compile Include="NewMeths\MatchMeths\MatchResultCol.cs" />
+    <Compile Include="NewMeths\MatchMeths\NCCMatchMeth.cs" />
+    <Compile Include="NewMeths\UI\FormAreaClosureMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormAreaClosureMethParam.Designer.cs">
+      <DependentUpon>FormAreaClosureMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormDefectBreakMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormDefectBreakMethParam.Designer.cs">
+      <DependentUpon>FormDefectBreakMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormDeepDefectCheckMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormDeepDefectCheckMethParam.Designer.cs">
+      <DependentUpon>FormDeepDefectCheckMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormMarginCheckMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormMarginCheckMethParam.Designer.cs">
+      <DependentUpon>FormMarginCheckMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\VariationModelMeth.cs" />
+    <Compile Include="NewMeths\UI\FormChipOffsetMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormChipOffsetMethParam.designer.cs">
+      <DependentUpon>FormChipOffsetMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormFitLCMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormFitLCMethParam.Designer.cs">
+      <DependentUpon>FormFitLCMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormMeasureMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormMeasureMethParam.Designer.cs">
+      <DependentUpon>FormMeasureMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FromCryCrackMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FromCryCrackMethParam.Designer.cs">
+      <DependentUpon>FromCryCrackMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\VisionInspectDie.cs" />
+    <Compile Include="NewMeths\VisionInspectDieType.cs" />
+    <Compile Include="NewMeths\VisionInspectItem.cs" />
+    <Compile Include="NewMeths\VisionInspectPlat.cs" />
+    <Compile Include="NewMeths\InspectMeths\ICOTInspectMeth.cs" />
+    <Compile Include="NewMeths\InspectMeths\Meth_ColorDiff.cs" />
+    <Compile Include="NewMeths\InspectMeths\Meth_EdgeSize.cs" />
+    <Compile Include="NewMeths\InspectMeths\Re_RegionLoca.cs" />
+    <Compile Include="NewMeths\InspectMeths\Re_Threshold.cs" />
+    <Compile Include="NewMeths\InspectMeths\Meth_BreakLine.cs" />
+    <Compile Include="NewMeths\InspectMeths\Meth_CrystalLackOfThres.cs" />
+    <Compile Include="NewMeths\InspectMeths\Meth_CrystalMore.cs" />
+    <Compile Include="NewMeths\InspectMeths\Meth_RegionCilp.cs" />
+    <Compile Include="NewMeths\InspectMeths\Meth_RegionComplete.cs" />
+    <Compile Include="NewMeths\InspectMeths\Meth_Threshold.cs" />
+    <Compile Include="NewMeths\CartoonRegion.cs" />
+    <Compile Include="NewMeths\InspectResult.cs" />
+    <Compile Include="NewMeths\MatchMeths\MatchMeth.cs" />
+    <Compile Include="NewMeths\UI\FormBreakLineMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormBreakLineMethParam.Designer.cs">
+      <DependentUpon>FormBreakLineMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormColorDiffMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormColorDiffMethParam.Designer.cs">
+      <DependentUpon>FormColorDiffMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormCryLackOfThresMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormCryLackOfThresMethParam.Designer.cs">
+      <DependentUpon>FormCryLackOfThresMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormCryMoreMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormCryMoreMethParam.Designer.cs">
+      <DependentUpon>FormCryMoreMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormEdgeSizeMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormEdgeSizeMethParam.Designer.cs">
+      <DependentUpon>FormEdgeSizeMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormMinMaxParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormMinMaxParam.Designer.cs">
+      <DependentUpon>FormMinMaxParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormRegionClipMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormRegionClipMethParam.Designer.cs">
+      <DependentUpon>FormRegionClipMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormRegionCompleteMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormRegionCompleteMethParam.Designer.cs">
+      <DependentUpon>FormRegionCompleteMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormRegionLocaParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormRegionLocaParam.Designer.cs">
+      <DependentUpon>FormRegionLocaParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormSetClipRegion.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormSetClipRegion.Designer.cs">
+      <DependentUpon>FormSetClipRegion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormThresholdMethParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormThresholdMethParam.Designer.cs">
+      <DependentUpon>FormThresholdMethParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormThresholdParam.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NewMeths\UI\FormThresholdParam.Designer.cs">
+      <DependentUpon>FormThresholdParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMeths\VisionMatchs.cs" />
+    <Compile Include="PlayBackTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PlayBackTest.Designer.cs">
+      <DependentUpon>PlayBackTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="FormSetMatchSearchRegion.resx">
+      <DependentUpon>FormSetMatchSearchRegion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSimpleMatchForm.resx">
+      <DependentUpon>FormSimpleMatchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CreateModel.resx">
+      <DependentUpon>CreateModel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCreateNCCModel.resx">
+      <DependentUpon>FormCreateNCCModel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCryDefectShow.resx">
+      <DependentUpon>FormCryDefectShow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DefectFlow.resx">
+      <DependentUpon>DefectFlow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCartRegionManager.resx">
+      <DependentUpon>FormCartRegionManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCryResultShow.resx">
+      <DependentUpon>FormCryResultShow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormGoldenDie.resx">
+      <DependentUpon>FormGoldenDie.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormGoldenResultShow.resx">
+      <DependentUpon>FormGoldenResultShow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormImgReduced.resx">
+      <DependentUpon>FormImgReduced.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormInspectDieTypeConfig.resx">
+      <DependentUpon>FormInspectDieTypeConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormInspectPlatConfig1.resx">
+      <DependentUpon>FormInspectPlatConfig1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRegionManager.resx">
+      <DependentUpon>FormRegionManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InspectParamForm\FormInspectDieParamSet.resx">
+      <DependentUpon>FormInspectDieParamSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InspectParamForm\FormInspectDieTypeParamSet.resx">
+      <DependentUpon>FormInspectDieTypeParamSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormInspectMethBinSet.resx">
+      <DependentUpon>FormInspectMethBinSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormInspectMethManager.resx">
+      <DependentUpon>FormInspectMethManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormInspectPlats.resx">
+      <DependentUpon>FormInspectPlats.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMethDefectShow.resx">
+      <DependentUpon>FormMethDefectShow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormModelMatchManager.resx">
+      <DependentUpon>FormModelMatchManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormShowTime.resx">
+      <DependentUpon>FormShowTime.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InspectParamForm\FormAnalyzeMes.resx">
+      <DependentUpon>FormAnalyzeMes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InspectParamForm\FormItemsJudgeParamSet.resx">
+      <DependentUpon>FormItemsJudgeParamSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InspectParamForm\FormInspectParamSet.resx">
+      <DependentUpon>FormInspectParamSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InspectParamForm\FormItemsInspectParamSet.resx">
+      <DependentUpon>FormItemsInspectParamSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InspectParamForm\FormJudgeParamSet.resx">
+      <DependentUpon>FormJudgeParamSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InspectParamForm\FormMatchInspectParam.resx">
+      <DependentUpon>FormMatchInspectParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InspectParamForm\FormMatchMakeUpParam.resx">
+      <DependentUpon>FormMatchMakeUpParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InspectParamForm\FormMatchParam.resx">
+      <DependentUpon>FormMatchParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InspectParamForm\FormMatchWorkerManager.resx">
+      <DependentUpon>FormMatchWorkerManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InspectParamForm\FormMethAnalyzeParamSet.resx">
+      <DependentUpon>FormMethAnalyzeParamSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InspectParamForm\FormRegionInspectParamSet.resx">
+      <DependentUpon>FormRegionInspectParamSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InspectParamForm\FormRegionJudgeParamSet.resx">
+      <DependentUpon>FormRegionJudgeParamSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModelMatch.resx">
+      <DependentUpon>ModelMatch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormGetCryImg.resx">
+      <DependentUpon>FormGetCryImg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormAreaClosureMethParam.resx">
+      <DependentUpon>FormAreaClosureMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormDefectBreakMethParam.resx">
+      <DependentUpon>FormDefectBreakMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormBreakLineMethParam.resx">
+      <DependentUpon>FormBreakLineMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormChipOffsetMethParam.resx">
+      <DependentUpon>FormChipOffsetMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormColorDiffMethParam.resx">
+      <DependentUpon>FormColorDiffMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormCryLackOfThresMethParam.resx">
+      <DependentUpon>FormCryLackOfThresMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormCryMoreMethParam.resx">
+      <DependentUpon>FormCryMoreMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormEdgeSizeMethParam.resx">
+      <DependentUpon>FormEdgeSizeMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormFitLCMethParam.resx">
+      <DependentUpon>FormFitLCMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormMarginCheckMethParam.resx">
+      <DependentUpon>FormMarginCheckMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormMeasureMethParam.resx">
+      <DependentUpon>FormMeasureMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormMinMaxParam.resx">
+      <DependentUpon>FormMinMaxParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormRegionClipMethParam.resx">
+      <DependentUpon>FormRegionClipMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormRegionCompleteMethParam.resx">
+      <DependentUpon>FormRegionCompleteMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormRegionLocaParam.resx">
+      <DependentUpon>FormRegionLocaParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormSetClipRegion.resx">
+      <DependentUpon>FormSetClipRegion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormDeepDefectCheckMethParam.resx">
+      <DependentUpon>FormDeepDefectCheckMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormThresholdMethParam.resx">
+      <DependentUpon>FormThresholdMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FormThresholdParam.resx">
+      <DependentUpon>FormThresholdParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMeths\UI\FromCryCrackMethParam.resx">
+      <DependentUpon>FromCryCrackMethParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PlayBackTest.resx">
+      <DependentUpon>PlayBackTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CameraManage\CameraFactory.csproj">
+      <Project>{a874563c-2e0e-4458-9927-da1051588ebd}</Project>
+      <Name>CameraFactory</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DataStructure\DataStructure.csproj">
+      <Project>{efe955d8-ac65-4086-bf5e-41606bb0fdd8}</Project>
+      <Name>DataStructure</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ImageConvertCenter\ImageConvertCenter.csproj">
+      <Project>{9a409e22-4324-4c50-b35e-a02634cc6d65}</Project>
+      <Name>ImageConvertCenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\PublicFuctionMeth\PublicFuctionMeth.csproj">
+      <Project>{f43b3429-3802-4f2d-9e5a-999c0be41ca4}</Project>
+      <Name>PublicFuctionMeth</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

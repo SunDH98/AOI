@@ -1,0 +1,796 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Inspection_COT.AlignCoordinationForm" Collapsed="true">
+    <Position X="16.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAJKAgAAQCAAQRAIgACAABACABAAAACAAAEGAAAAAEA=</HashCode>
+      <FileName>AlignCoordinationForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.ConfigFile" Collapsed="true">
+    <Position X="25.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAAAQAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAQAAAAA=</HashCode>
+      <FileName>AppConfig.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.CreateShapeModelFormPara" Collapsed="true">
+    <Position X="16.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>KgAAAAAAAAAAAQQAAAAAAACEAAAAAIAAAAoAAggAAAA=</HashCode>
+      <FileName>AppConfig.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.ModelMatchFormPara" Collapsed="true">
+    <Position X="23.5" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAAIAAAAIAAgAQIAAAAAAACEQAAAAIIABAgAAAgAABA=</HashCode>
+      <FileName>AppConfig.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.TestModelFormPara" Collapsed="true">
+    <Position X="16.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>AppConfig.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.PlayBackTestFormPara" Collapsed="true">
+    <Position X="27" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAAAAAAAAAAAAIAAAAAAAAAIAIAAAAAAAAAAAA=</HashCode>
+      <FileName>AppConfig.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.AppConfig" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="18.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAACQAEAAAQEAAAAAAACAAAAgAAAgAAAAAAAA=</HashCode>
+      <FileName>AppConfig.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Inspection_COT.CreateModel" Collapsed="true">
+    <Position X="30.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>9wQCCUQjoCAjUBVpBxiACGCHARCQIRDkoXjyQhiJISE=</HashCode>
+      <FileName>CreateModel.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.DefectDieInfo_Form" Collapsed="true">
+    <Position X="21.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAqAQDu8AmI4Q4B+WBGqCcLGUDJBMgM+fCJKFzEBpHI=</HashCode>
+      <FileName>DefectDieInfo_Form.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.DefectRegionData" Collapsed="true">
+    <Position X="27" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAIAAAAAAAAAAAABAAAAAgAAAAAAA=</HashCode>
+      <FileName>DefectDieInfo_Form.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.DefectFlow" Collapsed="true">
+    <Position X="23.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAICAACQQwBAoAgCAIAATAAAIAQCCBEgQABSIBaA=</HashCode>
+      <FileName>DefectFlow.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.FormCartRegionManager" Collapsed="true">
+    <Position X="16.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IoAQIABAACAAAACEAACAYIECEAIABQqAFBBSAgABAAA=</HashCode>
+      <FileName>FormCartRegionManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.FormImgReduced" Collapsed="true">
+    <Position X="23.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAAQACAAAACAAACCAAACQAAABAAAgIAAA4RAACQ=</HashCode>
+      <FileName>FormImgReduced.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.FormInspectMethManager" Collapsed="true">
+    <Position X="25.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BRQgQIIFsCAACAAEAACAAAgCAAQAAAAAAiAiACgAACA=</HashCode>
+      <FileName>FormInspectMethManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.FormInspectPlatConfig" Collapsed="true">
+    <Position X="28.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIQAASGoAKBAANAAEA2aiQACIBBSQQEjGSAqQACMIGA=</HashCode>
+      <FileName>FormInspectPlatConfig.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.FormInspectPlats" Collapsed="true">
+    <Position X="30.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAACACAAAAAAAACAAgACAAAAAAAAgAAQAQAIACQ=</HashCode>
+      <FileName>FormInspectPlats.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.FormInspectParamSet" Collapsed="true">
+    <Position X="27" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAIAAQICAAAAAIAACBIAACAAQAAASAAiAAACQhACA=</HashCode>
+      <FileName>InspectParamForm\FormInspectParamSet.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.FormJudgeParamSet" Collapsed="true">
+    <Position X="16.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAACCAAAACAAACAIIACgAAAIECAAiACEAAAIGA=</HashCode>
+      <FileName>InspectParamForm\FormJudgeParamSet.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.FormMatchMakeUpParam" Collapsed="true">
+    <Position X="18.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAEwACAgABEwAACAAAACAAAAAAAAAAACAAIAIAA=</HashCode>
+      <FileName>InspectParamForm\FormMatchMakeUpParam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.FormMatchParam" Collapsed="true">
+    <Position X="20" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>5xgABAQAACAAABEQEGCABAACEAAEAQCECKAAAAAAYBE=</HashCode>
+      <FileName>InspectParamForm\FormMatchParam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.FormRegionInspectParamSet" Collapsed="true">
+    <Position X="25.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABIIACQBCAAgBAIBYCAAAAGAABIAACAACAKAQKAICA=</HashCode>
+      <FileName>InspectParamForm\FormRegionInspectParamSet.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.FormRegionJudgeParamSet" Collapsed="true">
+    <Position X="27" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIBAEAACADAAGACgABCAASACAAAAAABEAAAICIAAAAA=</HashCode>
+      <FileName>InspectParamForm\FormRegionJudgeParamSet.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.ModelMatch" Collapsed="true">
+    <Position X="21.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAEAygACAAAWECICCASMADAQAAAAoQECECgBAkkAA=</HashCode>
+      <FileName>ModelMatch.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.CartoonRegion" Collapsed="true">
+    <Position X="20" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAXAAAANAQgBIIACAAAEAEQARAIgAEgAQBEQQAAAEAA=</HashCode>
+      <FileName>NewMeths\CartoonRegion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.RegionParam" Collapsed="true">
+    <Position X="30.5" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABQAAIGAAAgIABAAACAAAQAAFJIQIBACAAAEEAQAgAA=</HashCode>
+      <FileName>NewMeths\CartoonRegion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.ClipRegionShapeParam" Collapsed="true">
+    <Position X="21.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAABAAACAAAAAAAAAAAAAAAAAEAAAAAAA=</HashCode>
+      <FileName>NewMeths\CartoonRegion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.CommonDatas" Collapsed="true">
+    <Position X="23.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAIAAAAQCAAAAAAAAAAAACIgAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\CommonDatas.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.CryCommonData" Collapsed="true">
+    <Position X="18.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\CommonDatas.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectItemCommonData" Collapsed="true">
+    <Position X="20" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAABAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\CommonDatas.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectRegionCommonData" Collapsed="true">
+    <Position X="27" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAA=</HashCode>
+      <FileName>NewMeths\CommonDatas.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMethCommonData" Collapsed="true">
+    <Position X="23.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAACAAAAA=</HashCode>
+      <FileName>NewMeths\CommonDatas.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.COTInspectItem" Collapsed="true">
+    <Position X="27" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACBAEAAAAAAAIAAAkIAEAEYAQABEAAAAQBEAABAAQAE=</HashCode>
+      <FileName>NewMeths\COTInspectItem.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectItemParam" Collapsed="true">
+    <Position X="21.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAwAAAAAAAAAAIAAEAAAEAAAAAAAAEAAAAAAAQIA=</HashCode>
+      <FileName>NewMeths\COTInspectItem.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.COTInspectPlat" Collapsed="true">
+    <Position X="28.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAhABEUAAAIAKABCAAAEAAAAAAAEAASAQBAAgEAIACA=</HashCode>
+      <FileName>NewMeths\COTInspectPlat.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectPlatParam" Collapsed="true">
+    <Position X="25.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAABAAAAAAAAAAAAACIAAAAAAAAiQAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\COTInspectPlat.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.LocationMakeUpParam" Collapsed="true">
+    <Position X="30.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAgAAAAAAAQAAAAAAAAAAAAIAAEAUAAEA=</HashCode>
+      <FileName>NewMeths\COTInspectPlat.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectResult" Collapsed="true">
+    <Position X="28.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAIAgACIAABAAgIABAAAAAAAACAAAAAAAAAAAAQA=</HashCode>
+      <FileName>NewMeths\InspectResult.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.CryInspectMes" Collapsed="true">
+    <Position X="20" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAQAAJAAAAAACAAAhAQAAAAAAAAACAAAEgAIAAI=</HashCode>
+      <FileName>NewMeths\InspectResult.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.DefectRegion" Collapsed="true">
+    <Position X="25.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAIAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectResult.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.DefectRegionInfo" Collapsed="true">
+    <Position X="28.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectResult.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.PlayBackTest" Collapsed="true">
+    <Position X="25.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AmiYUDv8ZCIrY4D+GQTngmLCQBLCmlxmlKJKCyExpPI=</HashCode>
+      <FileName>PlayBackTest.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.Program" Collapsed="true">
+    <Position X="28.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>Program.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection.Helper.HalconWindowHelper" Collapsed="true">
+    <Position X="18.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAIAA=</HashCode>
+      <FileName>Helper\HalconWindowHelper.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.BaseParam" Collapsed="true">
+    <Position X="7.25" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAACAAAAAAECAAAAAAIBAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\ICOTInspectMeth.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.InspectParam" Collapsed="true">
+    <Position X="7.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\ICOTInspectMeth.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.JudgeParam" Collapsed="true">
+    <Position X="7.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\ICOTInspectMeth.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.CryInspectedInfo" Collapsed="true">
+    <Position X="7.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAgAEAAAAAAAAAAAgAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\ICOTInspectMeth.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.Meth_BreakLine" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="25.25" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQBAAiAqAQIJASAAAAAMAGAAQAAAQAACQBEAgIAAAgI=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_BreakLine.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.BreakLineBaseParam" Collapsed="true">
+    <Position X="0.5" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_BreakLine.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.BreakLineInspectParam" Collapsed="true">
+    <Position X="7.25" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAIAAAAABAAAAAAEAAEAABAJAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_BreakLine.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.BreakLineJudgeParam" Collapsed="true">
+    <Position X="7.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAAEAAAAAAAAAEAQEAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_BreakLine.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.BreakLineInspectedInfo" Collapsed="true">
+    <Position X="7.25" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAEAAEAAAAAAABABAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_BreakLine.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.Meth_CrystalLackOf" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="27" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CBDgliQoA0AJIQBoAAEMIGBAQwAQQEACQRkAgIAKAAo=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalLackOf.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.CryStalLackOfBaseParam" Collapsed="true">
+    <Position X="9.5" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalLackOf.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.CryStalLackOfInspectParam" Collapsed="true">
+    <Position X="0.5" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gRAEAAgABAJACEEAAgAARAAABBgAAAAAAAAAEAAAAgA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalLackOf.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.CryStalLackOfJudgeParam" Collapsed="true">
+    <Position X="0.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQEAAAAAAAAAAAEAAAAAAAAAAAAABAAAAAAAAAAEA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalLackOf.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.CryLackOfInspectedInfo" Collapsed="true">
+    <Position X="0.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAAAAAAAAAAAAAAEAAAAAAAAABAABAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalLackOf.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.Meth_CrystalLackOfThres" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="28.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAJAECAoBwCJAQACAAEMAmAAQAQAQYACQREigIAACAI=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalLackOfThres.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.CryStalLackOfThresBaseParam" Collapsed="true">
+    <Position X="7.25" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalLackOfThres.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.CryStalLackOfThresInspectParam" Collapsed="true">
+    <Position X="14" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgEAQoAAAJQAAEAQhAAAARQBAAEAAAAQAAAAAAgARA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalLackOfThres.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.CryStalLackOfThresJudgeParam" Collapsed="true">
+    <Position X="11.75" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQEAAAAAAAAAAAEAAAAAAAAAAAAABAAAAAAAAAAEA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalLackOfThres.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.CryLackOfThresInspectedInfo" Collapsed="true">
+    <Position X="11.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAAAAAAAAAAAAAAEAAAAAAAAABAABAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalLackOfThres.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.Meth_CrystalMore" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="30.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABCAiAogQIBCAAEAAgMAGMAQAAAQEACQBEIgIAAAAI=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalMore.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.CryMoreBaseParam" Collapsed="true">
+    <Position X="11.75" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalMore.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.CryMoreInspectParam" Collapsed="true">
+    <Position X="2.75" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAAQAAAAAAAAAAEAAAAAAAABAAAAQAAAAAAAACgAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalMore.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.CryMoreJudgeParam" Collapsed="true">
+    <Position X="2.75" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAABMAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalMore.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.CryMoreInspectedInfo" Collapsed="true">
+    <Position X="2.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAACAAAAAAAAAAAAAAAAIAAABAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalMore.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.Meth_RegionCilp" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="16.5" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAAAoAQIACAAgAAAMAGAAQAAAQAACQBEAgIAABAI=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_RegionCilp.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.RegionClipBaseParam" Collapsed="true">
+    <Position X="2.75" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_RegionCilp.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.RegionClipInspectParam" Collapsed="true">
+    <Position X="9.5" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAAAAAAAAAAAAAEAAAAEgAABAAAAQAAAAAAEAAgAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_RegionCilp.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.RegionClipJudgeParam" Collapsed="true">
+    <Position X="9.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAABMAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_RegionCilp.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.RegionClipInspectedInfo" Collapsed="true">
+    <Position X="9.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAIAABAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_RegionCilp.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.Meth_RegionComplete" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="18.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAIQoAQIBIAAAAAAMAGAAQAAAQAACQBEAgIAAAAI=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_RegionComplete.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.RegionCompleteBaseParam" Collapsed="true">
+    <Position X="14" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_RegionComplete.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.RegionCompleteInspectParam" Collapsed="true">
+    <Position X="5" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAABBAAAECEAAEAAAANAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_RegionComplete.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.RegionCompleteJudgeParam" Collapsed="true">
+    <Position X="5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAQQAAAAAAAACAAgAAAAAAAAAAAAAAAAAAEEAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_RegionComplete.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.RegionCompleteInspectedInfo" Collapsed="true">
+    <Position X="5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAgAAAAAAEAAAAAAAEABAAAAAAAAAAAAQ=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_RegionComplete.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.Meth_Threshold" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="20" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQBAAgBoBQABAAggAIAMAGAAQAAAUAACQBEAgKAAAgI=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_Threshold.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.ThresholdBaseParam" Collapsed="true">
+    <Position X="5" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_Threshold.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.ThresholdInspectParam" Collapsed="true">
+    <Position X="11.75" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAIAAAAABEAAAAAEAAEAgAABAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_Threshold.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.ThresholdLimitParam" Collapsed="true">
+    <Position X="18.25" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAABAAAAAAEAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_Threshold.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.ThresholdJudgeParam" Collapsed="true">
+    <Position X="14" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABUQQAAAgAAAQAAAAAAAAAQAAAAAAAIIRAAIIABAQ=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_Threshold.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.InspectMeths.ThresholdCryInspectedInfo" Collapsed="true">
+    <Position X="14" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEhAAAAAAAAAAAAAAAAAAAAAAgAABAAAAEAAAAAAAI=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_Threshold.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.MatchMeths.MatchDiff" Collapsed="true">
+    <Position X="16.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAQAIAAAAAAgAAAAgAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\MatchMeths\MatchMeth.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.MatchMeths.MatchLocation" Collapsed="true">
+    <Position X="18.25" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAACBAAAAQAAIQAAAAAAAICAAAAAACBAAAEAAI=</HashCode>
+      <FileName>NewMeths\MatchMeths\MatchMeth.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.MatchMeths.MatchParam" Collapsed="true">
+    <Position X="21.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAEAkAAAACAEAAgAAAKAACEQKCABAANACAAAACAAAI=</HashCode>
+      <FileName>NewMeths\MatchMeths\MatchMeth.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.MatchMeths.MatchResult" Collapsed="true">
+    <Position X="23.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAEBEAAAIAEwCAAAAAAAAAACICAAAgACAAAgEAAI=</HashCode>
+      <FileName>NewMeths\MatchMeths\MatchMeth.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.MatchMeths.MatchMeth" Collapsed="true">
+    <Position X="20" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CARAAgAAAAAAAAAAEAAAAGAABAAMAAQgUBCAAAAAAAA=</HashCode>
+      <FileName>NewMeths\MatchMeths\MatchMeth.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.UI.FormBreakLineParam" Collapsed="true">
+    <Position X="30.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>4ABKAAABEigCIBAAAACAAgQCAAgIAABAAABEAABAACA=</HashCode>
+      <FileName>NewMeths\UI\FormBreakLineParam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.UI.FormCryLackOfParam" Collapsed="true">
+    <Position X="18.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>/wrqgBNwADAMExAEAACAAIRKgIwOEAEVwWABEIIEAL4=</HashCode>
+      <FileName>NewMeths\UI\FormCryLackOfParam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.UI.FormCryLackOfThresParam" Collapsed="true">
+    <Position X="20" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>/yRAAAEAADCEABEgAACACIUCBAgIBCMAgCQQAAEAADI=</HashCode>
+      <FileName>NewMeths\UI\FormCryLackOfThresParam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.UI.FormCryMoreParam" Collapsed="true">
+    <Position X="21.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>dgFACACAACEQACAAAACQQAQCEQRJAIAiAABAAAQAIAA=</HashCode>
+      <FileName>NewMeths\UI\FormCryMoreParam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.UI.FormRegionClipParam" Collapsed="true">
+    <Position X="21.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>soBKQCgYAKSBATgACgigAQQCAAAJAgAAEGASkgCIAAA=</HashCode>
+      <FileName>NewMeths\UI\FormRegionClipParam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.UI.FormRegionCompleteParam" Collapsed="true">
+    <Position X="23.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>6QBKAAIAACAIFGAAABCEAAYCAgAIAAEQYGAAAAACAAA=</HashCode>
+      <FileName>NewMeths\UI\FormRegionCompleteParam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.UI.FormSetClipRegion" Collapsed="true">
+    <Position X="28.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AADAAAAAACAAIBAAAACACAQDAAgIAAQAAAACgAAACAA=</HashCode>
+      <FileName>NewMeths\UI\FormSetClipRegion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.UI.FormThresholdParam" Collapsed="true">
+    <Position X="30.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>+ABOAAAgkCACIAIAAAigAQgDAQAIQSAAACAAABBAAAA=</HashCode>
+      <FileName>NewMeths\UI\FormThresholdParam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inspection_COT.UI.FormThresLimitParam" Collapsed="true">
+    <Position X="16.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>MABKAAAQACAAAAAAAAigAAQCAQIAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\UI\FormThresLimitParam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="Inspection_COT.InspectMeths.ICOTInspectMeth" Collapsed="true">
+    <Position X="16.5" Y="8.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAAAgAQAAAAAAAAAAAEAAAAAAAAAAABEAgIAAAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\ICOTInspectMeth.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Enum Name="Inspection_COT.Metric" Collapsed="true">
+    <Position X="28.75" Y="9.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAgAAAAAAAgAAAAAAAAAAQAAAAAAAAAA=</HashCode>
+      <FileName>AppConfig.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="Inspection_COT.InspectPlatType" Collapsed="true">
+    <Position X="23.5" Y="9.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAEAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\COTInspectPlat.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="Inspection_COT.Region_Color" Collapsed="true">
+    <Position X="16.5" Y="10.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAACAAAAAAUAAAAAIUAAAAAAQAAAAAIAAAAAAABgA=</HashCode>
+      <FileName>NewMeths\COTInspectPlat.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="Inspection_COT.RunMode" Collapsed="true">
+    <Position X="21.75" Y="10.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAECAAAAAAAAAAAAAAAAAAACAAAACAAAAAAA=</HashCode>
+      <FileName>NewMeths\COTInspectPlat.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="Inspection_COT.InspectRunStatus" Collapsed="true">
+    <Position X="25.25" Y="9.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABABAAAAAAAASAAAAJAAAAAAAEAAAAJAAIiAAiAA=</HashCode>
+      <FileName>NewMeths\COTInspectPlat.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="Inspection_COT.PolarityType" Collapsed="true">
+    <Position X="30.5" Y="9.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAA=</HashCode>
+      <FileName>NewMeths\COTInspectPlat.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="Inspection_COT.RegionType" Collapsed="true">
+    <Position X="20" Y="10.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAgAAgAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\COTInspectPlat.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="Inspection_COT.CryNG" Collapsed="true">
+    <Position X="18.25" Y="9.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IABAAYAAAAEEwIARCAEAAABIAEAAAAAAAAABAABAAgA=</HashCode>
+      <FileName>NewMeths\COTInspectPlat.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="Inspection_COT.InspectMethType" Collapsed="true">
+    <Position X="21.75" Y="9.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAoAAAAAAACCAAAAAAACAAAAAAAAAAAABAAQAAAAAA=</HashCode>
+      <FileName>NewMeths\COTInspectPlat.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="Inspection_COT.InitStatus" Collapsed="true">
+    <Position X="20" Y="9.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAQIAYASAAABAAAACAAAAAgCFAAQAgIAAAAAAAA=</HashCode>
+      <FileName>NewMeths\COTInspectPlat.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="Inspection_COT.InspectMeths.CryLookType" Collapsed="true">
+    <Position X="16.5" Y="9.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAKABAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalLackOf.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="Inspection_COT.InspectMeths.LackOfThresLookType" Collapsed="true">
+    <Position X="27" Y="9.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABBAACAAAAAAAAAAAAAAAAAAACEAAAAAAAIABAAA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_CrystalLackOfThres.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="Inspection_COT.InspectMeths.RegionCompleteLookType" Collapsed="true">
+    <Position X="18.25" Y="10.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAIAFAQA=</HashCode>
+      <FileName>NewMeths\InspectMeths\Meth_RegionComplete.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="Inspection_COT.MatchMeths.SortType" Collapsed="true">
+    <Position X="23.5" Y="10.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAIAAQAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NewMeths\MatchMeths\MatchMeth.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Microsoft YaHei UI" Size="9" />
+</ClassDiagram>

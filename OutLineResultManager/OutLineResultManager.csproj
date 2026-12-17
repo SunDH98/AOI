@@ -1,0 +1,204 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{008F7BB8-C763-45CC-980E-2F83FECFD5B0}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>OutLineResultManager</RootNamespace>
+    <AssemblyName>OutLineResultManager</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AOIFrameWork, Version=2.0.6.17, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\DLL\AOIFrameWork.dll</HintPath>
+    </Reference>
+    <Reference Include="ImageListView, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\DLL\ImageListView.dll</HintPath>
+    </Reference>
+    <Reference Include="NetWorkHelper, Version=4.18.4.25, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\DLL\NetWorkHelper.exe</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="VisionLibNet, Version=18.11.0.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\DLL\VisionLibNet.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="clientForm\TcpClientForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="clientForm\TcpClientForm.Designer.cs">
+      <DependentUpon>TcpClientForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCombineOffsetSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCombineOffsetSet.Designer.cs">
+      <DependentUpon>FormCombineOffsetSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCombineStateMap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCombineStateMap.Designer.cs">
+      <DependentUpon>FormCombineStateMap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormOutlineCombine.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormOutlineCombine.Designer.cs">
+      <DependentUpon>FormOutlineCombine.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormSingleWaferResultCol.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="FormSingleWaferResultCol.Designer.cs">
+      <DependentUpon>FormSingleWaferResultCol.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormResultCol.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="FormResultCol.Designer.cs">
+      <DependentUpon>FormResultCol.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormResultHelperParam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormResultHelperParam.Designer.cs">
+      <DependentUpon>FormResultHelperParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FromOutLine.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FromOutLine.Designer.cs">
+      <DependentUpon>FromOutLine.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OutLineResultHelper.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="clientForm\TcpClientForm.resx">
+      <DependentUpon>TcpClientForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCombineOffsetSet.resx">
+      <DependentUpon>FormCombineOffsetSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCombineStateMap.resx">
+      <DependentUpon>FormCombineStateMap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormOutlineCombine.resx">
+      <DependentUpon>FormOutlineCombine.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSingleWaferResultCol.resx">
+      <DependentUpon>FormSingleWaferResultCol.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormResultCol.resx">
+      <DependentUpon>FormResultCol.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormResultHelperParam.resx">
+      <DependentUpon>FormResultHelperParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FromOutLine.resx">
+      <DependentUpon>FromOutLine.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="ClassDiagram1.cd" />
+    <None Include="ClassDiagram2.cd" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CryDefectReview\CryDefectReview.csproj">
+      <Project>{1af686db-6f21-48ae-a251-1e91048ab283}</Project>
+      <Name>CryDefectReview</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DataStructure\DataStructure.csproj">
+      <Project>{efe955d8-ac65-4086-bf5e-41606bb0fdd8}</Project>
+      <Name>DataStructure</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ImageConvertCenter\ImageConvertCenter.csproj">
+      <Project>{9a409e22-4324-4c50-b35e-a02634cc6d65}</Project>
+      <Name>ImageConvertCenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\InspectDataSummary\InspectDataSummary.csproj">
+      <Project>{d54d62f2-00f9-4535-a4e8-f096d9e5c2d7}</Project>
+      <Name>InspectDataSummary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OutReportManager\OutReportManager.csproj">
+      <Project>{547c6d70-4417-4ede-8f23-5954fb115a0b}</Project>
+      <Name>OutReportManager</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\PublicFuctionMeth\PublicFuctionMeth.csproj">
+      <Project>{f43b3429-3802-4f2d-9e5a-999c0be41ca4}</Project>
+      <Name>PublicFuctionMeth</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\RecipeLibrary\RecipeLibrary.csproj">
+      <Project>{62eecf27-0f73-4385-8cbf-c76bcc7182a4}</Project>
+      <Name>RecipeLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\WaferEditor\WaferEditorPlat.csproj">
+      <Project>{fd370430-d078-47c9-a0eb-57393afd3113}</Project>
+      <Name>WaferEditorPlat</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

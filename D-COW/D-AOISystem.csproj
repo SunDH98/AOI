@@ -1,0 +1,406 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8FD2BE28-48CC-4966-9928-1F8AF1C32937}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>D_AOISystem</RootNamespace>
+    <AssemblyName>D_AOISystem</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>34.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AOIFrameWork, Version=2.0.12.4, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\DLL\AOIFrameWork.dll</HintPath>
+    </Reference>
+    <Reference Include="CTCPSocketF, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\DLL\CTCPSocketF.exe</HintPath>
+    </Reference>
+    <Reference Include="DScriptPlus">
+      <HintPath>..\DLL\DScriptPlus.dll</HintPath>
+    </Reference>
+    <Reference Include="NetWorkHelper">
+      <HintPath>..\DLL\NetWorkHelper.exe</HintPath>
+    </Reference>
+    <Reference Include="RecipeManager, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\RecipeManager.dll</HintPath>
+    </Reference>
+    <Reference Include="RegisterAOI, Version=1.0.9.9, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\DLL\RegisterAOI.dll</HintPath>
+    </Reference>
+    <Reference Include="SecsEquipNET">
+      <HintPath>..\EquipSecsNet\bin\Debug\SecsEquipNET.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Runtime.Serialization.Formatters.Soap" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="ThridLibray, Version=1.0.0.31445, Culture=neutral, PublicKeyToken=407bb547be8622a9, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\CameraManage\dll\ThridLibray.dll</HintPath>
+    </Reference>
+    <Reference Include="VisionLibNet, Version=18.11.0.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\DLL\VisionLibNet.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Auto.cs" />
+    <Compile Include="Common\FileOperate.cs" />
+    <Compile Include="Common\ImageDataOperator.cs" />
+    <Compile Include="Common\Performance.cs" />
+    <Compile Include="Common\XMLSerializer.cs" />
+    <Compile Include="DataInfo\CDataCommon.cs" />
+    <Compile Include="DataInfo\Globe.cs" />
+    <Compile Include="Device\Aligner\CAlignerManage.cs" />
+    <Compile Include="Device\Aligner\Form_Aligner.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Device\Aligner\Form_Aligner.Designer.cs">
+      <DependentUpon>Form_Aligner.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCollector.cs" />
+    <Compile Include="Function\Combain\CombianImage.cs" />
+    <Compile Include="Function\Combain\CombianImageSimple.cs" />
+    <Compile Include="Function\FormAutoDeleteDir.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Function\FormAutoDeleteDir.Designer.cs">
+      <DependentUpon>FormAutoDeleteDir.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Function\FormAutoFocus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Function\FormAutoFocus.designer.cs">
+      <DependentUpon>FormAutoFocus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Function\FormImageDisp.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Function\FormImageDisp.Designer.cs">
+      <DependentUpon>FormImageDisp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Function\FormImageMove.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Function\FormImageMove.Designer.cs">
+      <DependentUpon>FormImageMove.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Function\FormNightPointFocus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Function\FormNightPointFocus.Designer.cs">
+      <DependentUpon>FormNightPointFocus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Function\FormWaferAlignCheck.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Function\FormWaferAlignCheck.Designer.cs">
+      <DependentUpon>FormWaferAlignCheck.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Function\ImageAutoFocus.cs" />
+    <Compile Include="Function\MapEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Function\MapEditor.Designer.cs">
+      <DependentUpon>MapEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Function\PublicFuctionMeths.cs" />
+    <Compile Include="Function\WaferManage.cs" />
+    <Compile Include="ParamType\BasicParam.cs" />
+    <Compile Include="ParamType\DebugParam.cs" />
+    <Compile Include="DataInfo\ResultCsv.cs" />
+    <Compile Include="ParamType\SystemParam.cs" />
+    <Compile Include="Device\FormMove.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Device\FormMove.designer.cs">
+      <DependentUpon>FormMove.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Function\AutoRotateCorrect.cs" />
+    <Compile Include="Function\Combain\CombainFile.cs" />
+    <Compile Include="Function\ReportCreate.cs" />
+    <Compile Include="Function\WaferMapOp.cs" />
+    <Compile Include="Machine.cs" />
+    <Compile Include="DataInfo\DataCenter.cs" />
+    <Compile Include="DataInfo\DataType.cs" />
+    <Compile Include="Device\TcpClient.cs" />
+    <Compile Include="Device\TcpClientForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Device\TcpClientForm.Designer.cs">
+      <DependentUpon>TcpClientForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Device\TcpServer.cs" />
+    <Compile Include="Device\TcpServerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Device\TcpServerForm.Designer.cs">
+      <DependentUpon>TcpServerForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HW.cs" />
+    <Compile Include="ProcessThread\ImageAquThread.cs" />
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Common\PrcoessQueue.cs" />
+    <Compile Include="ProcessThread\ImageMarkThread.cs" />
+    <Compile Include="ProcessThread\ImageProcessThread.cs" />
+    <Compile Include="ProcessThread\MotionRunThread.cs" />
+    <Compile Include="ProcessThread\ResultCombian.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ScriptDebug.cs" />
+    <Compile Include="SettingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SettingForm.Designer.cs">
+      <DependentUpon>SettingForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SummaryOfResult\WaferStatueForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SummaryOfResult\WaferStatueForm.Designer.cs">
+      <DependentUpon>WaferStatueForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Device\Aligner\Form_Aligner.resx">
+      <DependentUpon>Form_Aligner.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Device\FormMove.resx">
+      <DependentUpon>FormMove.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Device\TcpClientForm.resx">
+      <DependentUpon>TcpClientForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Device\TcpServerForm.resx">
+      <DependentUpon>TcpServerForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Function\FormAutoDeleteDir.resx">
+      <DependentUpon>FormAutoDeleteDir.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Function\FormAutoFocus.resx">
+      <DependentUpon>FormAutoFocus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Function\FormImageDisp.resx">
+      <DependentUpon>FormImageDisp.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Function\FormImageMove.resx">
+      <DependentUpon>FormImageMove.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Function\FormNightPointFocus.resx">
+      <DependentUpon>FormNightPointFocus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Function\FormWaferAlignCheck.resx">
+      <DependentUpon>FormWaferAlignCheck.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Function\MapEditor.resx">
+      <DependentUpon>MapEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="SettingForm.resx">
+      <DependentUpon>SettingForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SummaryOfResult\WaferStatueForm.resx">
+      <DependentUpon>WaferStatueForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Aligner\Aligner.csproj">
+      <Project>{4c40f63c-dc7b-4fe0-bdf6-82baa0f3a239}</Project>
+      <Name>Aligner</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AutoFocusSystem\AutoFocusSystem.csproj">
+      <Project>{4049b196-1010-4e94-987a-674eacde1a5e}</Project>
+      <Name>AutoFocusSystem</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CameraManage\CameraFactory.csproj">
+      <Project>{a874563c-2e0e-4458-9927-da1051588ebd}</Project>
+      <Name>CameraFactory</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CameraWorkOperator\CameraWorkOperator.csproj">
+      <Project>{847c5f7d-bb7e-43da-b16a-a5236855c368}</Project>
+      <Name>CameraWorkOperator</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CommunicationSerial\CommunicationSerial.csproj">
+      <Project>{bb96cc84-3833-4d16-9304-88cf7393fba4}</Project>
+      <Name>CommunicationSerial</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DataStructure\DataStructure.csproj">
+      <Project>{efe955d8-ac65-4086-bf5e-41606bb0fdd8}</Project>
+      <Name>DataStructure</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EquipSecsNet\EquipSecsNet.csproj">
+      <Project>{EFB2D96A-765C-4EF8-8E51-A811BA8CF203}</Project>
+      <Name>EquipSecsNet</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FocusPointAutoCheck\FocusPointAutoCheck.csproj">
+      <Project>{8349fdbe-8460-48f1-aaef-904e3db7bdcb}</Project>
+      <Name>FocusPointAutoCheck</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ImageConvertCenter\ImageConvertCenter.csproj">
+      <Project>{9a409e22-4324-4c50-b35e-a02634cc6d65}</Project>
+      <Name>ImageConvertCenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\InspectDataSummary\InspectDataSummary.csproj">
+      <Project>{d54d62f2-00f9-4535-a4e8-f096d9e5c2d7}</Project>
+      <Name>InspectDataSummary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\InspectionSystem\InspectionSystem.csproj">
+      <Project>{29747b79-68c5-4877-a0f0-f0efb314afc8}</Project>
+      <Name>InspectionSystem</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntranetReader\IntranetReader.csproj">
+      <Project>{6a564486-1296-4b69-871a-f68955ff2c50}</Project>
+      <Name>IntranetReader</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LenAdapterSystem\LenAdapterSystem.csproj">
+      <Project>{53a062f8-4ec8-4644-9974-fb1e1792a387}</Project>
+      <Name>LenAdapterSystem</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LightWeakDetection\LightWeakDetection.csproj">
+      <Project>{323e0e79-73aa-412c-9e8e-a977e5411fd4}</Project>
+      <Name>LightWeakDetection</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MachineRunState\MachineRunState.csproj">
+      <Project>{a078a516-dd1a-4a92-a2de-b9d765c8a9f0}</Project>
+      <Name>MachineRunState</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MotionCard\MotionCard.csproj">
+      <Project>{82cbde96-b902-475f-afc1-a72763785375}</Project>
+      <Name>MotionCard</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OCR\OcrNS.csproj">
+      <Project>{56466f5a-4cc3-404a-9846-3f6bc0391d55}</Project>
+      <Name>OcrNS</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OPTC\OPTC.csproj">
+      <Project>{36cd1a72-28b8-47d6-b3ca-efddef8239c4}</Project>
+      <Name>OPTC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OutReportManager\OutReportManager.csproj">
+      <Project>{547c6d70-4417-4ede-8f23-5954fb115a0b}</Project>
+      <Name>OutReportManager</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\PrescanPlat\PrescanPlat.csproj">
+      <Project>{9ea61e70-4136-47e9-b77a-fc43eae10644}</Project>
+      <Name>PrescanPlat</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\PublicFuctionMeth\PublicFuctionMeth.csproj">
+      <Project>{f43b3429-3802-4f2d-9e5a-999c0be41ca4}</Project>
+      <Name>PublicFuctionMeth</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\RecipeCreateHelper\RecipeCreateHelper.csproj">
+      <Project>{25aebf33-1318-45e6-9d16-e1bb70720f6e}</Project>
+      <Name>RecipeCreateHelper</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\RecipeLibrary\RecipeLibrary.csproj">
+      <Project>{62eecf27-0f73-4385-8cbf-c76bcc7182a4}</Project>
+      <Name>RecipeLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\RobotControl\MainFlow.csproj">
+      <Project>{a0f01e3a-7f45-4abe-81aa-a0f8a91fc4e8}</Project>
+      <Name>MainFlow</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ScannerFactory\ScannerFactory.csproj">
+      <Project>{916325a6-9b38-4aab-b7c7-abf3b677922b}</Project>
+      <Name>ScannerFactory</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SubInspectStation\SubInspectStation.csproj">
+      <Project>{051e2917-de8a-492e-aded-19d794c3b7a8}</Project>
+      <Name>SubInspectStation</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\WaferEditor\WaferEditorPlat.csproj">
+      <Project>{fd370430-d078-47c9-a0eb-57393afd3113}</Project>
+      <Name>WaferEditorPlat</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="34.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Function\Combain\OriMap\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,147 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{62EECF27-0F73-4385-8CBF-C76BCC7182A4}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>RecipeLibrary</RootNamespace>
+    <AssemblyName>RecipeLibrary</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AOIFrameWork">
+      <HintPath>..\DLL\AOIFrameWork.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="VisionLibNet, Version=21.5.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\DLL\VisionLibNet.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ExpandChip\FormExpandChipEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExpandChip\FormExpandChipEdit.Designer.cs">
+      <DependentUpon>FormExpandChipEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ExpandChip\FormExpandChipTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExpandChip\FormExpandChipTest.Designer.cs">
+      <DependentUpon>FormExpandChipTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCurRecipeParam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCurRecipeParam.Designer.cs">
+      <DependentUpon>FormCurRecipeParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormRecipeModelParam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormRecipeModelParam.Designer.cs">
+      <DependentUpon>FormRecipeModelParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IMainParamWithRecipe.cs" />
+    <Compile Include="Param\ActiveFuctionParam.cs" />
+    <Compile Include="Param\AutoFocusParam.cs" />
+    <Compile Include="Param\AutoRotateCorrectParam.cs" />
+    <Compile Include="Param\RecipeBasicParam.cs" />
+    <Compile Include="Param\WaferParam.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RecipeData.cs" />
+    <Compile Include="RecipeParamModel.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="ExpandChip\FormExpandChipEdit.resx">
+      <DependentUpon>FormExpandChipEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExpandChip\FormExpandChipTest.resx">
+      <DependentUpon>FormExpandChipTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCurRecipeParam.resx">
+      <DependentUpon>FormCurRecipeParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRecipeModelParam.resx">
+      <DependentUpon>FormRecipeModelParam.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Aligner\Aligner.csproj">
+      <Project>{4c40f63c-dc7b-4fe0-bdf6-82baa0f3a239}</Project>
+      <Name>Aligner</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CameraManage\CameraFactory.csproj">
+      <Project>{a874563c-2e0e-4458-9927-da1051588ebd}</Project>
+      <Name>CameraFactory</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DataStructure\DataStructure.csproj">
+      <Project>{efe955d8-ac65-4086-bf5e-41606bb0fdd8}</Project>
+      <Name>DataStructure</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OCR\OcrNS.csproj">
+      <Project>{56466f5a-4cc3-404a-9846-3f6bc0391d55}</Project>
+      <Name>OcrNS</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OPTC\OPTC.csproj">
+      <Project>{36cd1a72-28b8-47d6-b3ca-efddef8239c4}</Project>
+      <Name>OPTC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OutReportManager\OutReportManager.csproj">
+      <Project>{547c6d70-4417-4ede-8f23-5954fb115a0b}</Project>
+      <Name>OutReportManager</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\PrescanPlat\PrescanPlat.csproj">
+      <Project>{9ea61e70-4136-47e9-b77a-fc43eae10644}</Project>
+      <Name>PrescanPlat</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\PublicFuctionMeth\PublicFuctionMeth.csproj">
+      <Project>{f43b3429-3802-4f2d-9e5a-999c0be41ca4}</Project>
+      <Name>PublicFuctionMeth</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\RecipeManager\RecipeManager.csproj">
+      <Project>{695a4e34-0d96-41d3-ae54-0f49f9f8e175}</Project>
+      <Name>RecipeManager</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

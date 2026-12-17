@@ -1,0 +1,307 @@
+﻿namespace MeasureSystem.MethViews
+{
+    partial class FormCircularMeasure
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.splitContainer1 = new System.Windows.Forms.SplitContainer();
+            this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.splitContainer2 = new System.Windows.Forms.SplitContainer();
+            this.btn_loadImg = new System.Windows.Forms.Button();
+            this.cbx_use = new System.Windows.Forms.CheckBox();
+            this.splitContainer3 = new System.Windows.Forms.SplitContainer();
+            this.groupBox2 = new System.Windows.Forms.GroupBox();
+            this.ppgt_mainParam = new System.Windows.Forms.PropertyGrid();
+            this.splitContainer4 = new System.Windows.Forms.SplitContainer();
+            this.btn_shape = new System.Windows.Forms.Button();
+            this.btn_setRegion = new System.Windows.Forms.Button();
+            this.groupBox3 = new System.Windows.Forms.GroupBox();
+            this.ppgt_measureModelparam = new System.Windows.Forms.PropertyGrid();
+            this.hWindow_Final1 = new ViewWindow.HWindow_Final();
+            ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).BeginInit();
+            this.splitContainer1.Panel1.SuspendLayout();
+            this.splitContainer1.Panel2.SuspendLayout();
+            this.splitContainer1.SuspendLayout();
+            this.groupBox1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.splitContainer2)).BeginInit();
+            this.splitContainer2.Panel1.SuspendLayout();
+            this.splitContainer2.Panel2.SuspendLayout();
+            this.splitContainer2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.splitContainer3)).BeginInit();
+            this.splitContainer3.Panel1.SuspendLayout();
+            this.splitContainer3.Panel2.SuspendLayout();
+            this.splitContainer3.SuspendLayout();
+            this.groupBox2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.splitContainer4)).BeginInit();
+            this.splitContainer4.Panel1.SuspendLayout();
+            this.splitContainer4.Panel2.SuspendLayout();
+            this.splitContainer4.SuspendLayout();
+            this.groupBox3.SuspendLayout();
+            this.SuspendLayout();
+            // 
+            // splitContainer1
+            // 
+            this.splitContainer1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.splitContainer1.FixedPanel = System.Windows.Forms.FixedPanel.Panel1;
+            this.splitContainer1.Location = new System.Drawing.Point(0, 0);
+            this.splitContainer1.Margin = new System.Windows.Forms.Padding(4);
+            this.splitContainer1.Name = "splitContainer1";
+            // 
+            // splitContainer1.Panel1
+            // 
+            this.splitContainer1.Panel1.Controls.Add(this.groupBox1);
+            // 
+            // splitContainer1.Panel2
+            // 
+            this.splitContainer1.Panel2.Controls.Add(this.hWindow_Final1);
+            this.splitContainer1.Size = new System.Drawing.Size(1790, 1191);
+            this.splitContainer1.SplitterDistance = 361;
+            this.splitContainer1.SplitterWidth = 5;
+            this.splitContainer1.TabIndex = 5;
+            // 
+            // groupBox1
+            // 
+            this.groupBox1.Controls.Add(this.splitContainer2);
+            this.groupBox1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.groupBox1.Location = new System.Drawing.Point(0, 0);
+            this.groupBox1.Margin = new System.Windows.Forms.Padding(4);
+            this.groupBox1.Name = "groupBox1";
+            this.groupBox1.Padding = new System.Windows.Forms.Padding(4);
+            this.groupBox1.Size = new System.Drawing.Size(361, 1191);
+            this.groupBox1.TabIndex = 0;
+            this.groupBox1.TabStop = false;
+            this.groupBox1.Text = "操作";
+            // 
+            // splitContainer2
+            // 
+            this.splitContainer2.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.splitContainer2.FixedPanel = System.Windows.Forms.FixedPanel.Panel1;
+            this.splitContainer2.Location = new System.Drawing.Point(4, 22);
+            this.splitContainer2.Margin = new System.Windows.Forms.Padding(4);
+            this.splitContainer2.Name = "splitContainer2";
+            this.splitContainer2.Orientation = System.Windows.Forms.Orientation.Horizontal;
+            // 
+            // splitContainer2.Panel1
+            // 
+            this.splitContainer2.Panel1.Controls.Add(this.btn_loadImg);
+            this.splitContainer2.Panel1.Controls.Add(this.cbx_use);
+            // 
+            // splitContainer2.Panel2
+            // 
+            this.splitContainer2.Panel2.Controls.Add(this.splitContainer3);
+            this.splitContainer2.Size = new System.Drawing.Size(353, 1165);
+            this.splitContainer2.SplitterDistance = 25;
+            this.splitContainer2.SplitterWidth = 5;
+            this.splitContainer2.TabIndex = 0;
+            // 
+            // btn_loadImg
+            // 
+            this.btn_loadImg.Dock = System.Windows.Forms.DockStyle.Right;
+            this.btn_loadImg.Location = new System.Drawing.Point(260, 0);
+            this.btn_loadImg.Margin = new System.Windows.Forms.Padding(4);
+            this.btn_loadImg.Name = "btn_loadImg";
+            this.btn_loadImg.Size = new System.Drawing.Size(93, 25);
+            this.btn_loadImg.TabIndex = 18;
+            this.btn_loadImg.Text = "加载图像";
+            this.btn_loadImg.UseVisualStyleBackColor = true;
+            // 
+            // cbx_use
+            // 
+            this.cbx_use.AutoSize = true;
+            this.cbx_use.Location = new System.Drawing.Point(4, 4);
+            this.cbx_use.Margin = new System.Windows.Forms.Padding(4);
+            this.cbx_use.Name = "cbx_use";
+            this.cbx_use.Size = new System.Drawing.Size(59, 19);
+            this.cbx_use.TabIndex = 8;
+            this.cbx_use.Text = "启用";
+            this.cbx_use.UseVisualStyleBackColor = true;
+            // 
+            // splitContainer3
+            // 
+            this.splitContainer3.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.splitContainer3.FixedPanel = System.Windows.Forms.FixedPanel.Panel1;
+            this.splitContainer3.Location = new System.Drawing.Point(0, 0);
+            this.splitContainer3.Margin = new System.Windows.Forms.Padding(4);
+            this.splitContainer3.Name = "splitContainer3";
+            this.splitContainer3.Orientation = System.Windows.Forms.Orientation.Horizontal;
+            // 
+            // splitContainer3.Panel1
+            // 
+            this.splitContainer3.Panel1.Controls.Add(this.groupBox2);
+            // 
+            // splitContainer3.Panel2
+            // 
+            this.splitContainer3.Panel2.Controls.Add(this.splitContainer4);
+            this.splitContainer3.Size = new System.Drawing.Size(353, 1135);
+            this.splitContainer3.SplitterDistance = 410;
+            this.splitContainer3.SplitterWidth = 5;
+            this.splitContainer3.TabIndex = 18;
+            // 
+            // groupBox2
+            // 
+            this.groupBox2.Controls.Add(this.ppgt_mainParam);
+            this.groupBox2.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.groupBox2.Location = new System.Drawing.Point(0, 0);
+            this.groupBox2.Name = "groupBox2";
+            this.groupBox2.Size = new System.Drawing.Size(353, 410);
+            this.groupBox2.TabIndex = 0;
+            this.groupBox2.TabStop = false;
+            this.groupBox2.Text = "公共参数";
+            // 
+            // ppgt_mainParam
+            // 
+            this.ppgt_mainParam.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.ppgt_mainParam.Location = new System.Drawing.Point(3, 21);
+            this.ppgt_mainParam.Margin = new System.Windows.Forms.Padding(4);
+            this.ppgt_mainParam.Name = "ppgt_mainParam";
+            this.ppgt_mainParam.Size = new System.Drawing.Size(347, 386);
+            this.ppgt_mainParam.TabIndex = 19;
+            // 
+            // splitContainer4
+            // 
+            this.splitContainer4.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.splitContainer4.FixedPanel = System.Windows.Forms.FixedPanel.Panel1;
+            this.splitContainer4.Location = new System.Drawing.Point(0, 0);
+            this.splitContainer4.Name = "splitContainer4";
+            this.splitContainer4.Orientation = System.Windows.Forms.Orientation.Horizontal;
+            // 
+            // splitContainer4.Panel1
+            // 
+            this.splitContainer4.Panel1.Controls.Add(this.btn_shape);
+            this.splitContainer4.Panel1.Controls.Add(this.btn_setRegion);
+            // 
+            // splitContainer4.Panel2
+            // 
+            this.splitContainer4.Panel2.Controls.Add(this.groupBox3);
+            this.splitContainer4.Size = new System.Drawing.Size(353, 720);
+            this.splitContainer4.SplitterDistance = 61;
+            this.splitContainer4.TabIndex = 1;
+            // 
+            // btn_shape
+            // 
+            this.btn_shape.Location = new System.Drawing.Point(231, 4);
+            this.btn_shape.Margin = new System.Windows.Forms.Padding(4);
+            this.btn_shape.Name = "btn_shape";
+            this.btn_shape.Size = new System.Drawing.Size(118, 42);
+            this.btn_shape.TabIndex = 21;
+            this.btn_shape.Text = "生效区域细节";
+            this.btn_shape.UseVisualStyleBackColor = true;
+            this.btn_shape.Click += new System.EventHandler(this.btn_shape_Click);
+            // 
+            // btn_setRegion
+            // 
+            this.btn_setRegion.Location = new System.Drawing.Point(9, 6);
+            this.btn_setRegion.Margin = new System.Windows.Forms.Padding(4);
+            this.btn_setRegion.Name = "btn_setRegion";
+            this.btn_setRegion.Size = new System.Drawing.Size(93, 40);
+            this.btn_setRegion.TabIndex = 19;
+            this.btn_setRegion.Text = "设置区域";
+            this.btn_setRegion.UseVisualStyleBackColor = true;
+            this.btn_setRegion.Click += new System.EventHandler(this.btn_setRegion_Click);
+            // 
+            // groupBox3
+            // 
+            this.groupBox3.Controls.Add(this.ppgt_measureModelparam);
+            this.groupBox3.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.groupBox3.Location = new System.Drawing.Point(0, 0);
+            this.groupBox3.Name = "groupBox3";
+            this.groupBox3.Size = new System.Drawing.Size(353, 655);
+            this.groupBox3.TabIndex = 0;
+            this.groupBox3.TabStop = false;
+            this.groupBox3.Text = "拟合圆参数";
+            // 
+            // ppgt_measureModelparam
+            // 
+            this.ppgt_measureModelparam.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.ppgt_measureModelparam.Location = new System.Drawing.Point(3, 21);
+            this.ppgt_measureModelparam.Margin = new System.Windows.Forms.Padding(4);
+            this.ppgt_measureModelparam.Name = "ppgt_measureModelparam";
+            this.ppgt_measureModelparam.Size = new System.Drawing.Size(347, 631);
+            this.ppgt_measureModelparam.TabIndex = 0;
+            // 
+            // hWindow_Final1
+            // 
+            this.hWindow_Final1.BackColor = System.Drawing.Color.Transparent;
+            this.hWindow_Final1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.hWindow_Final1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.hWindow_Final1.IsbarVisible = true;
+            this.hWindow_Final1.Location = new System.Drawing.Point(0, 0);
+            this.hWindow_Final1.Margin = new System.Windows.Forms.Padding(5);
+            this.hWindow_Final1.Name = "hWindow_Final1";
+            this.hWindow_Final1.Size = new System.Drawing.Size(1424, 1191);
+            this.hWindow_Final1.TabIndex = 1;
+            // 
+            // FormCircularMeasure
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 15F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(1790, 1191);
+            this.Controls.Add(this.splitContainer1);
+            this.Name = "FormCircularMeasure";
+            this.Text = "FormCircularMeasure";
+            this.splitContainer1.Panel1.ResumeLayout(false);
+            this.splitContainer1.Panel2.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).EndInit();
+            this.splitContainer1.ResumeLayout(false);
+            this.groupBox1.ResumeLayout(false);
+            this.splitContainer2.Panel1.ResumeLayout(false);
+            this.splitContainer2.Panel1.PerformLayout();
+            this.splitContainer2.Panel2.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.splitContainer2)).EndInit();
+            this.splitContainer2.ResumeLayout(false);
+            this.splitContainer3.Panel1.ResumeLayout(false);
+            this.splitContainer3.Panel2.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.splitContainer3)).EndInit();
+            this.splitContainer3.ResumeLayout(false);
+            this.groupBox2.ResumeLayout(false);
+            this.splitContainer4.Panel1.ResumeLayout(false);
+            this.splitContainer4.Panel2.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.splitContainer4)).EndInit();
+            this.splitContainer4.ResumeLayout(false);
+            this.groupBox3.ResumeLayout(false);
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.SplitContainer splitContainer1;
+        private System.Windows.Forms.GroupBox groupBox1;
+        private System.Windows.Forms.SplitContainer splitContainer2;
+        private System.Windows.Forms.Button btn_loadImg;
+        private System.Windows.Forms.CheckBox cbx_use;
+        private System.Windows.Forms.SplitContainer splitContainer3;
+        private System.Windows.Forms.GroupBox groupBox2;
+        private System.Windows.Forms.PropertyGrid ppgt_measureModelparam;
+        private System.Windows.Forms.PropertyGrid ppgt_mainParam;
+        private ViewWindow.HWindow_Final hWindow_Final1;
+        private System.Windows.Forms.GroupBox groupBox3;
+        private System.Windows.Forms.Button btn_setRegion;
+        private System.Windows.Forms.SplitContainer splitContainer4;
+        private System.Windows.Forms.Button btn_shape;
+    }
+}
